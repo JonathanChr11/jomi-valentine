@@ -1,0 +1,16 @@
+export const DITOLAK_CONSTANTS = [
+    "No",
+    "Nggak mau",
+    "Serius?",
+    "Yang bener?",
+    "Coba pikir lagi",
+    "Pasti ada yang salah",
+    "Wa sim luah (bener kan? :D)",
+    "Jojo sedihh :(",
+    "Ayangg... :(",
+    "PWISSS :3",
+    "Okee... aku menyerah :(",
+    "Masih ditekan terus? :(",
+    "Jujur....",
+    "Udah nggak kepikiran kata2nya :v",
+];
